@@ -13,27 +13,15 @@
 - Technology trends.
 - how-to guides.
 
-### Nice-to-have
-- Filter by:
-  - Categories
-  - Publication date
-
-- Comments
-- Share button
-  - Analyze the amount of share
-
-
-Portfolio:
+## Portfolio:
 - Personal projects.
 - Experience description / Link to download cv.
 
-
-About
+## About
 - Brief story (who I am).
 - Some easter eggs.
   - Hobbies.
   - Other projects.
-
 
 ## General www Nice to have.
 - Cache CDN
